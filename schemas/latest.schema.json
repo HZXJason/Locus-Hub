@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:locus-hub:latest:1",
+  "title": "Signed pointer",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "sequence", "catalogSha256", "signature"],
+  "properties": {
+    "schema": { "const": 1 },
+    "sequence": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "catalogSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "signature": { "type": "string", "pattern": "^[A-Za-z0-9+/]{86}==$" }
+  }
+}

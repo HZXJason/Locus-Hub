@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "hzxjason/participation-balance",
+  "version": "1.0.0",
+  "submissionId": "a01f6812-370d-402d-a4c3-b0fc522a5ad6",
+  "name": {
+    "en": "Participation Balance",
+    "zh": "量加权收盘位置"
+  },
+  "summary": {
+    "en": "Weight each close by its position within the candle and the share of volume it represents.",
+    "zh": "根据收盘价在本根区间的位置与成交量占比，衡量近期交易偏向。"
+  },
+  "usage": {
+    "en": "Span sets the volume window and SmoothN the length of the amber average. Balance ranges from −100 at the lows to 100 at the highs. Zero-range candles contribute neutral weight. Missing or negative volumes contribute no weight. A zero total leaves a gap. The current candle can move both readings. These are OHLCV estimates only. They cannot identify trade initiators or reconstruct the order book.",
+    "zh": "Span 为成交量窗口，SmoothN 为金色平滑线的长度。Balance 从收在最低点时的 −100 到最高点时的 100。零振幅 K 线贡献中性值，缺失或负成交量不参与加权，窗口总量为零则留空。两个读数都可能在盘中变化。仅使用 OHLCV 估算，无法识别主动买卖方向或还原盘口。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "volume",
+  "tags": [
+    "OHLCV",
+    "balance",
+    "量价",
+    "副图"
+  ],
+  "type": "indicator",
+  "placement": "SUB_PANE",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 18,
+      "key": "span"
+    },
+    {
+      "defaultValue": 5,
+      "key": "smoothn"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#38bdf8",
+      "key": "balance",
+      "lineWidth": 1.0,
+      "plotType": "HISTOGRAM"
+    },
+    {
+      "defaultColor": "#eaa23a",
+      "key": "smoothed",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "5988f88fee6a2bd98bf74f586e43966b970524ef7797843633ea2e0387bef897",
+  "previewSha256": "8490e6ce4957bf3392e2519089a62647de6f5101583d095b1ad4d5a818392d14"
+}

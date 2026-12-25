@@ -1,0 +1,35 @@
+name: Indicator feedback / 指标反馈
+description: Report incorrect results or request a review / 反馈计算问题或申请复核
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues use the private process in SECURITY.md.
+        Please omit secrets, real accounts, positions and screenshots containing private data.
+        安全问题请遵循 SECURITY.md 中的私密流程。请勿公开凭据、账户、持仓和个人截图。
+  - type: input
+    id: coordinate
+    attributes:
+      label: Indicator ID and version / 指标 ID 和版本
+      placeholder: author/slug 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic / 类型
+      options:
+        - Numeric result / 数值
+        - Appearance / 显示
+        - Compatibility / 兼容性
+        - Attribution, deprecation or withdrawal / 署名、废弃或下架
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Expected behavior, actual behavior and synthetic reproduction / 预期、实际表现及合成复现步骤
+      description: Use wave-v1 and include relevant bar indices, inputs and client version.
+    validations:
+      required: true

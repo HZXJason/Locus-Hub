@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:locus-hub:engine-report:1",
+  "title": "One independently produced report for an exact indicator package",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "id", "version", "digest", "engineDigest", "passed", "fixture",
+    "prefixes", "confirmedBars", "checks", "usage"],
+  "properties": {
+    "schema": { "const": 1 },
+    "id": { "$ref": "urn:locus-hub:manifest:1#/$defs/identity" },
+    "version": { "$ref": "urn:locus-hub:manifest:1#/$defs/version" },
+    "digest": { "$ref": "urn:locus-hub:manifest:1#/$defs/sha256" },
+    "engineDigest": { "$ref": "urn:locus-hub:manifest:1#/$defs/sha256" },
+    "passed": { "const": true },
+    "fixture": { "const": "wave-v1" },
+    "prefixes": { "const": [64, 96, 128, 255] },
+    "confirmedBars": { "const": 256 },
+    "checks": { "type": "integer", "minimum": 1, "maximum": 128 },
+    "usage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["operations", "stateBytes", "warmup"],
+      "properties": {
+        "operations": { "type": "integer", "minimum": 0, "maximum": 512 },
+        "stateBytes": { "type": "integer", "minimum": 0, "maximum": 8388608 },
+        "warmup": { "type": "integer", "minimum": 0, "maximum": 2000 }
+      }
+    }
+  }
+}

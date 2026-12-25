@@ -1,0 +1,54 @@
+name: Review indicator data
+on:
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    name: Review indicator data
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Read only tools, dependencies and workflows from the trusted base.
+      # No PR checkout, candidate install, cache, secret, bot write or publication.
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          persist-credentials: false
+          submodules: false
+          lfs: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: npm run preflight -- --tracked
+      - name: Read contributor blobs as data
+        if: github.event_name == 'pull_request_target'
+        env:
+          HUB_IMPORTER_ID: ${{ vars.HUB_IMPORTER_ID }}
+          HUB_REVIEW_PUBLIC_KEY: ${{ vars.HUB_REVIEW_PUBLIC_KEY }}
+          PR_NUMBER: ${{ github.event.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_EXPECTED: ${{ github.event.pull_request.head.sha }}
+          LOGIN: ${{ github.event.pull_request.user.login }}
+          ACCOUNT: ${{ github.event.pull_request.user.id }}
+        shell: bash
+        run: |
+          set -eu
+          [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]
+          ulimit -f 262144
+          timeout 120s git -c fetch.fsckObjects=true fetch --no-tags --no-recurse-submodules --depth=1 \
+            "https://github.com/$GITHUB_REPOSITORY.git" "refs/pull/$PR_NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_EXPECTED"
+          node tools/check-pr.mjs --allow-no-indicators --base "$BASE" --head "$HEAD_EXPECTED" --actor "$LOGIN" --owner-id "$ACCOUNT"
+      - name: Report merged package digests for independent review
+        if: github.event_name != 'pull_request_target'
+        run: node tools/validate.mjs --json

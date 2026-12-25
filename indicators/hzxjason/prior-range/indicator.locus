@@ -1,0 +1,7 @@
+{ Compare the close with a channel formed entirely before this candle. }
+Window := INPUT(18, 3, 120, 1, "Completed candles");
+PriorHigh : IF(BARPOS >= Window, REF(HHV(H, Window), 1), NA), #23baac, LINETHICK2;
+PriorLow : IF(BARPOS >= Window, REF(LLV(L, Window), 1), NA), #e57470, LINETHICK2;
+Midpoint : (PriorHigh + PriorLow) / 2, #8191ae, DASHED;
+Outside := IF(BARPOS >= Window, (C > PriorHigh) - (C < PriorLow), NA);
+ClosedBreak : REF(Outside, 1), NODRAW;

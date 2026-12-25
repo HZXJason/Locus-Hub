@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "hzxjason/range-pulse",
+  "version": "1.0.0",
+  "submissionId": "18234535-0d83-48a4-a8de-85832e7f8a24",
+  "name": {
+    "en": "Range Compression and Expansion",
+    "zh": "波幅压缩与扩张"
+  },
+  "summary": {
+    "en": "See how much the recent trading range has widened or narrowed against a slower baseline.",
+    "zh": "对比近期与长期真实波幅均值，用百分比描述收缩和扩张。"
+  },
+  "usage": {
+    "en": "NearN and FarN set short and long windows, initially 5 and 28 bars. Pulse of 20 means the recent average true range is 20 percent wider. Gate places symmetric guides around zero. The guides separate quiet and active periods without assigning price direction. Pulse is blank when the long baseline is zero or the window is incomplete. Current values can change before the close.",
+    "zh": "NearN、FarN 分别控制短、长窗口，默认 5 和 28 根。Pulse 为 20 表示短期平均真实波幅高出长期 20%。Gate 控制零线上下两条对称参考线，便于区分平静和活跃阶段，数值不指示价格方向。长期基准为零或样本不足时 Pulse 留空。当前读数在收盘前可能变化。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "volatility",
+  "tags": [
+    "range",
+    "volatility",
+    "压缩",
+    "扩张"
+  ],
+  "type": "indicator",
+  "placement": "SUB_PANE",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 5,
+      "key": "nearn"
+    },
+    {
+      "defaultValue": 28,
+      "key": "farn"
+    },
+    {
+      "defaultValue": 18,
+      "key": "gate"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#38bdf8",
+      "key": "pulse",
+      "lineWidth": 1.0,
+      "plotType": "HISTOGRAM"
+    },
+    {
+      "defaultColor": "#eb9952",
+      "key": "expansion",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#25aeb8",
+      "key": "compression",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "313fefb1feba85c146e003737c1d19fb0b614089f20bc4dada4a7a55f15954d5",
+  "previewSha256": "1c98388c4e68522baf8e09e022329ccb10f4a33ce331d2a2ae5a923b2a04abed"
+}

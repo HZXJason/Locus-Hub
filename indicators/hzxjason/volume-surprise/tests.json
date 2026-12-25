@@ -1,0 +1,107 @@
+{
+  "checks": [
+    {
+      "bar": 20,
+      "output": "multiple",
+      "tolerance": 1e-06,
+      "value": 1.0227885652642934
+    },
+    {
+      "bar": 63,
+      "output": "multiple",
+      "tolerance": 1e-06,
+      "value": 1.0040042972946577
+    },
+    {
+      "bar": 97,
+      "output": "multiple",
+      "tolerance": 1e-06,
+      "value": 13.128390596745026
+    },
+    {
+      "bar": 127,
+      "output": "multiple",
+      "tolerance": 1e-06,
+      "value": 0.9662699045856337
+    },
+    {
+      "bar": 255,
+      "output": "multiple",
+      "tolerance": 1e-06,
+      "value": 0.9568812758417011
+    },
+    {
+      "bar": 0,
+      "output": "threshold",
+      "tolerance": 1e-06,
+      "value": 2.0
+    },
+    {
+      "bar": 63,
+      "output": "threshold",
+      "tolerance": 1e-06,
+      "value": 2.0
+    },
+    {
+      "bar": 95,
+      "output": "threshold",
+      "tolerance": 1e-06,
+      "value": 2.0
+    },
+    {
+      "bar": 127,
+      "output": "threshold",
+      "tolerance": 1e-06,
+      "value": 2.0
+    },
+    {
+      "bar": 255,
+      "output": "threshold",
+      "tolerance": 1e-06,
+      "value": 2.0
+    },
+    {
+      "bar": 23,
+      "output": "spike",
+      "tolerance": 1e-06,
+      "value": 3.515301301155775
+    },
+    {
+      "bar": 97,
+      "output": "spike",
+      "tolerance": 1e-06,
+      "value": 13.128390596745026
+    },
+    {
+      "bar": 21,
+      "output": "closedspike",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 63,
+      "output": "closedspike",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "closedspike",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 254,
+      "output": "closedspike",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "closedspike",
+      "tolerance": 1e-06,
+      "value": 0.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

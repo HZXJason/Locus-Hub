@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "hzxjason/atr-rails",
+  "version": "1.0.0",
+  "submissionId": "e8ce8a30-cca0-4fac-9aa0-3bc7cf5c0cfe",
+  "name": {
+    "en": "Previous-Close ATR Rails",
+    "zh": "前收确认 ATR 通道"
+  },
+  "summary": {
+    "en": "Use the prior close to set both the centerline and the width for the entire next bar.",
+    "zh": "在前一根收盘时确定中线和轨宽，让当前 K 线内的参照水平保持稳定。"
+  },
+  "usage": {
+    "en": "Span is the number of bars for the mean midpoint and Wilder ATR. Factor multiplies the prior ATR to set each rail. Observe whether the current price leaves this fixed envelope. OffsetATR shows the signed distance in ATR units and moves intrabar. It stays empty at zero volatility. The rails need Span completed bars. Earlier history can affect the ATR seed.",
+    "zh": "Span 为高低价中点均线与 Wilder ATR 的计算周期。Factor 控制上下轨相对中线的 ATR 倍数。观察当前价格是否离开这个固定区间。OffsetATR 显示带方向的 ATR 距离，盘中会变化，波动为零时留空。轨道需积累 Span 根已收盘数据，更早历史可以影响 ATR 初始值。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "volatility",
+  "tags": [
+    "ATR",
+    "channel",
+    "波幅",
+    "确认"
+  ],
+  "type": "indicator",
+  "placement": "MAIN",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 16,
+      "key": "span"
+    },
+    {
+      "defaultValue": 1.8,
+      "key": "factor"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#e8ad4d",
+      "key": "basis",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#358ed8",
+      "key": "upperrail",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#358ed8",
+      "key": "lowerrail",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#a78bfa",
+      "key": "offsetatr",
+      "lineWidth": 1.5,
+      "plotType": "HIDDEN"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "71216102d49d6c40cb3eb8cf40cd8e6a787d9b99d24f425c6781737a5be92a1d",
+  "previewSha256": "f38ca6334af49818e35570c455071e896411198550c2416f394163136e5b8d63"
+}

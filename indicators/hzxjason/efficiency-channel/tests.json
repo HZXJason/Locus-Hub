@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "bar": 14,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 105.67520823643608
+    },
+    {
+      "bar": 63,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 107.97117793221902
+    },
+    {
+      "bar": 95,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 107.56542496088439
+    },
+    {
+      "bar": 127,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 109.89674905525357
+    },
+    {
+      "bar": 253,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 112.1075115847861
+    },
+    {
+      "bar": 255,
+      "output": "guide",
+      "tolerance": 1e-06,
+      "value": 111.96338931610289
+    },
+    {
+      "bar": 14,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 107.73686220389135
+    },
+    {
+      "bar": 63,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 108.93541031173494
+    },
+    {
+      "bar": 95,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 107.58120668599491
+    },
+    {
+      "bar": 127,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 110.83115461167694
+    },
+    {
+      "bar": 253,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 112.82016412163694
+    },
+    {
+      "bar": 255,
+      "output": "ceiling",
+      "tolerance": 1e-06,
+      "value": 112.73878317094113
+    },
+    {
+      "bar": 14,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 103.6135542689808
+    },
+    {
+      "bar": 63,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 107.0069455527031
+    },
+    {
+      "bar": 95,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 107.54964323577386
+    },
+    {
+      "bar": 127,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 108.9623434988302
+    },
+    {
+      "bar": 253,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 111.39485904793526
+    },
+    {
+      "bar": 255,
+      "output": "floorline",
+      "tolerance": 1e-06,
+      "value": 111.18799546126465
+    }
+  ],
+  "fixture": "wave-v1"
+}

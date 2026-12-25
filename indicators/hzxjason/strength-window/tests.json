@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "bar": 14,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 12.77533039647598
+    },
+    {
+      "bar": 63,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 60.98070394720802
+    },
+    {
+      "bar": 95,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 60.98070394720802
+    },
+    {
+      "bar": 127,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 68.4640533542995
+    },
+    {
+      "bar": 181,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 78.71700943290821
+    },
+    {
+      "bar": 255,
+      "output": "strength",
+      "tolerance": 1e-06,
+      "value": 58.00284839393012
+    },
+    {
+      "bar": 37,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 100.0
+    },
+    {
+      "bar": 63,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 45.544542226423026
+    },
+    {
+      "bar": 95,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 50.0
+    },
+    {
+      "bar": 127,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 76.96222552531651
+    },
+    {
+      "bar": 181,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 100.00000000000001
+    },
+    {
+      "bar": 255,
+      "output": "location",
+      "tolerance": 1e-06,
+      "value": 0.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

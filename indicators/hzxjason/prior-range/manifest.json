@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "hzxjason/prior-range",
+  "version": "1.0.0",
+  "submissionId": "091b5d3b-34a2-41dd-9c78-cc6fcac1e172",
+  "name": {
+    "en": "Prior Range Break",
+    "zh": "前区间突破"
+  },
+  "summary": {
+    "en": "Keep the current candle out of the high and low calculation so a new extreme cannot move its own threshold.",
+    "zh": "剔除当前 K 线后计算前期高低点，避免本根新高或新低同时抬高突破门槛。"
+  },
+  "usage": {
+    "en": "Window selects completed candles, initially 18. PriorHigh, PriorLow and Midpoint stay fixed throughout the current bar. ClosedBreak shows whether the preceding close finished above its prior range (1), below (−1), or inside (0). A wick through a boundary alone does not count. The rails require Window completed bars and the signal needs one more close.",
+    "zh": "Window 选择已完成的 K 线数量，默认 18 根。PriorHigh、PriorLow 和 Midpoint 在当前 K 线内固定。ClosedBreak 为 1 表示前一根收盘价高于它自己的前区间上沿，−1 表示低于下沿，0 表示仍在区间内。仅影线穿越不计入。轨道需要 Window 根收盘数据，确认信号再多等一根。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "structure",
+  "tags": [
+    "range",
+    "breakout",
+    "结构",
+    "突破"
+  ],
+  "type": "indicator",
+  "placement": "MAIN",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 18,
+      "key": "window"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#23baac",
+      "key": "priorhigh",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#e57470",
+      "key": "priorlow",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#8191ae",
+      "key": "midpoint",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#a78bfa",
+      "key": "closedbreak",
+      "lineWidth": 1.5,
+      "plotType": "HIDDEN"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "4d181cac18fa41386957b67ddfb961ba96584c2374e31bef315d50819b0077e6",
+  "previewSha256": "17df6fd3c47b136492b80f353efb2ecebdf57ed45caddc7ca0a1988bf6cd9905"
+}

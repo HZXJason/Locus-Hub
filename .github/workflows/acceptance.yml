@@ -1,0 +1,38 @@
+name: Announce an accepted indicator
+on:
+  repository_dispatch:
+    types: [hub-published-v1]
+
+permissions: {}
+
+jobs:
+  comment:
+    if: vars.HUB_NOTIFICATIONS == 'enabled' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: hub-notice-${{ github.event.client_payload.digest }}
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: write
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node tools/notify.mjs
+        env:
+          HUB_NOTIFICATIONS: ${{ vars.HUB_NOTIFICATIONS }}
+          HUB_PUBLIC_KEY: ${{ vars.HUB_PUBLIC_KEY }}
+          HUB_BASE: ${{ vars.HUB_BASE }}
+          HUB_WEB: ${{ vars.HUB_WEB }}
+          HUB_PR: ${{ github.event.client_payload.pr }}
+          HUB_SEQUENCE: ${{ github.event.client_payload.sequence }}
+          HUB_DIGEST: ${{ github.event.client_payload.digest }}
+          GITHUB_TOKEN: ${{ github.token }}

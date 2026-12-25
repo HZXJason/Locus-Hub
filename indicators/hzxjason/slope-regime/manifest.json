@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "hzxjason/slope-regime",
+  "version": "1.0.0",
+  "submissionId": "3c60fb55-a9a2-4e87-8bac-962a971dd83c",
+  "name": {
+    "en": "Two-Close Slope Regime",
+    "zh": "双收盘斜率状态"
+  },
+  "summary": {
+    "en": "Require two closes on the same side of a volatility-adjusted slope threshold before changing state.",
+    "zh": "连续两根收盘的标准化回归斜率都超过同向阈值后，才显示该方向的状态。"
+  },
+  "usage": {
+    "en": "Span sets both the linear regression and ATR windows. Pitch measures the fitted slope per bar divided by ATR and can move intrabar. Gate defaults to 0.12. State reads the two prior closed slopes, reporting 1 above Gate, −1 below its negative, and 0 otherwise. The default first state appears on bar 15. Insufficient history and a missing prior ATR leave a gap. A longer ATR seed may affect earlier readings.",
+    "zh": "Span 同时控制线性回归与 ATR 窗口。Pitch 为每根回归斜率除以 ATR，盘中会变动。Gate 默认 0.12。State 读取前两根收盘斜率，均高于 Gate 为 1，均低于负阈值为 −1，其余为 0。默认第 15 根起显示状态。历史不足或上一根无法取得有效 ATR 时留空。更早历史会影响初始 ATR。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "trend",
+  "tags": [
+    "slope",
+    "ATR",
+    "regime",
+    "状态"
+  ],
+  "type": "indicator",
+  "placement": "SUB_PANE",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 12,
+      "key": "span"
+    },
+    {
+      "defaultValue": 0.12,
+      "key": "gate"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#339fde",
+      "key": "pitch",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#f59e0b",
+      "key": "state",
+      "lineWidth": 1.0,
+      "plotType": "HISTOGRAM"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "cc9438a744df8685a3c3fc36eb4d75ff9b4ed2765ed4b935d7f661aa234bdef2",
+  "previewSha256": "ff76c1e68143de33eefbe92cf8ef7468bb7ec00792146f476feaddc5195290f2"
+}

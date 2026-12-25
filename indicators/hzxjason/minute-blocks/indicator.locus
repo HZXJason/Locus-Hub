@@ -1,0 +1,11 @@
+{ Use a continuous one-minute UTC grid only. No external feed. }
+Minutes := INPUT(5, 2, 15, 1, "Minutes per block");
+StepOK := BAR_TIME - REF(BAR_TIME, 1) = 60000 AND MOD(BAR_TIME, 60000) = 0;
+Complete := EVERY(StepOK, Minutes);
+Boundary := Complete AND MOD(BAR_TIME, Minutes * 60000) = 0;
+Last1 := VALUEWHEN(Boundary, REF(C, 1), 0);
+Last2 := VALUEWHEN(Boundary, REF(C, 1), 1);
+Last3 := VALUEWHEN(Boundary, REF(C, 1), 2);
+Ready := EVERY(StepOK, Minutes * 4);
+Confirmed : IF(Ready, (Last1 + Last2 + Last3) / 3, NA), #f2a23d, LINETHICK3;
+Developing : IF(Ready, (C + Last1 + Last2) / 3, NA), #3099df, LINETHICK2;

@@ -1,0 +1,9 @@
+{ Slope is measured in units of true range per bar. }
+Span := INPUT(12, 4, 90, 1, "Regression window");
+Gate := INPUT(0.12, 0.02, 1, 0.01, "Slope threshold");
+Noise := ATR(Span);
+Pitch : IF(BARPOS >= Span AND Noise > 0, SLOPE(C, Span) / Noise, NA), #339fde, LINETHICK2;
+Rising := EVERY(Pitch > Gate, 2);
+Falling := EVERY(Pitch < -Gate, 2);
+State : REF(IF(BARPOS > Span AND Noise > 0, Rising - Falling, NA), 1), HISTOGRAM;
+HLINE(0, COLORGRAY);

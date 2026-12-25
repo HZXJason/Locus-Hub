@@ -1,0 +1,11 @@
+{ Directional progress divided by total distance traveled. }
+Span := INPUT(14, 4, 80, 1, "Efficiency window");
+WidthK := INPUT(1.6, 0.5, 4, 0.1, "Deviation multiplier");
+Travel := SUM(ABS(DIFF(C)), Span);
+Efficiency := IF(Travel > 0, ABS(DIFF(C, Span)) / Travel, 0);
+Track := DMA(HLC3, 0.08 + 0.42 * NZ(Efficiency, 0));
+Radius := WidthK * MA(ABS(C - Track), Span);
+Guide : IF(BARPOS >= Span, Track, NA), #f0ad40, LINETHICK2;
+Ceiling : Guide + Radius, #2db8ae;
+FloorLine : Guide - Radius, #2db8ae;
+FILL(Ceiling, FloorLine, "#2db8ae1a");

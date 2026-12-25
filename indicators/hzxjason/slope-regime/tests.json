@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "bar": 12,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": -0.3419126212127735
+    },
+    {
+      "bar": 63,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": 0.09669983756291155
+    },
+    {
+      "bar": 95,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": 5.955394894213941e-13
+    },
+    {
+      "bar": 100,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": -0.8370684787369268
+    },
+    {
+      "bar": 127,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": 0.2819219698082046
+    },
+    {
+      "bar": 255,
+      "output": "pitch",
+      "tolerance": 1e-06,
+      "value": 0.04455911682731354
+    },
+    {
+      "bar": 14,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": -1.0
+    },
+    {
+      "bar": 63,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 95,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 254,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "state",
+      "tolerance": 1e-06,
+      "value": 0.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

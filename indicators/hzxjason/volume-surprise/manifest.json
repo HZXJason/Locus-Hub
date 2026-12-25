@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "hzxjason/volume-surprise",
+  "version": "1.0.0",
+  "submissionId": "ed6fcd4a-e8b4-4c56-964e-5663948aa963",
+  "name": {
+    "en": "Volume Surprise",
+    "zh": "成交量异常倍数"
+  },
+  "summary": {
+    "en": "Compare current volume with a baseline fixed before this candle opened.",
+    "zh": "用本根开盘前已经确定的成交量均值，比较当前放量程度。"
+  },
+  "usage": {
+    "en": "Lookback averages the previous 20 candles by default. Multiple divides the current volume by that mean. Amber dots mark readings at or above Trigger, initially 2. A zero baseline leaves a gap. Treat reopening spikes cautiously after a halt. Intrabar volume accumulates, so the live ratio changes. ClosedSpike reports the preceding completed bar as 1 or 0 and stays empty when its baseline was unavailable.",
+    "zh": "Lookback 默认取此前 20 根的成交量均值。Multiple 为本根成交量除以该均值，达到 Trigger 阈值时出现金色圆点，默认阈值为 2 倍。基准为零时留空，停牌后刚恢复的高倍数需谨慎解读。成交量会在盘中累积。ClosedSpike 只显示前一根收盘时是否异常，1 为异常、0 为正常，缺少基准时留空。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "volume",
+  "tags": [
+    "relative-volume",
+    "anomaly",
+    "成交量"
+  ],
+  "type": "indicator",
+  "placement": "SUB_PANE",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 20,
+      "key": "lookback"
+    },
+    {
+      "defaultValue": 2.0,
+      "key": "trigger"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#38bdf8",
+      "key": "multiple",
+      "lineWidth": 1.0,
+      "plotType": "HISTOGRAM"
+    },
+    {
+      "defaultColor": "#f0ad40",
+      "key": "threshold",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#e59f23",
+      "key": "spike",
+      "lineWidth": 2.8,
+      "plotType": "DOT"
+    },
+    {
+      "defaultColor": "#a78bfa",
+      "key": "closedspike",
+      "lineWidth": 1.5,
+      "plotType": "HIDDEN"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "4bd2a7853aaba87664bf24f6fe2e21af660af388f0d21bf07d3338271d2afe0a",
+  "previewSha256": "6ad748ca524f7babd73022ae8ad00e5ae2b5299abde05236fdc75aac062f7eb7"
+}

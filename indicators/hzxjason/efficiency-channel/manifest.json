@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "hzxjason/efficiency-channel",
+  "version": "1.0.0",
+  "submissionId": "3534f1d7-60cd-4a56-9132-136f36b6cce2",
+  "name": {
+    "en": "Path Efficiency Channel",
+    "zh": "路径效率自适应通道"
+  },
+  "summary": {
+    "en": "Separate directional movement from noise by comparing net progress with the total path traveled.",
+    "zh": "以净位移和累计路程之比衡量方向性，让中线在单边走势中更快跟随价格。"
+  },
+  "usage": {
+    "en": "Span controls the path and deviation windows. WidthK scales the mean absolute distance to Guide. Smoothing increases from 0.08 on a flat path to 0.50 on a one-way path. The first valid channel needs Span plus one bars. Compare price with the channel to judge whether a move is large relative to recent deviations. Its boundaries change intrabar. Initial values depend on how much history is loaded.",
+    "zh": "Span 同时控制路径与偏差窗口，WidthK 调节收盘价相对 Guide 的平均绝对偏差倍数。横盘时平滑系数为 0.08，单向移动时可升至 0.50。至少需要 Span 加 1 根数据。可用上下轨判断当前移动相对近期偏差是否突出。通道会随盘中价格变化，初始值受加载历史长度影响。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "trend",
+  "tags": [
+    "adaptive",
+    "DMA",
+    "channel",
+    "趋势"
+  ],
+  "type": "indicator",
+  "placement": "MAIN",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 14,
+      "key": "span"
+    },
+    {
+      "defaultValue": 1.6,
+      "key": "widthk"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#f0ad40",
+      "key": "guide",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#2db8ae",
+      "key": "ceiling",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#2db8ae",
+      "key": "floorline",
+      "lineWidth": 1.5,
+      "plotType": "LINE"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "33c831fd15bc8d81a2cbc85f79ae475339c1c6bebff48d9cb3effc83bc46e4dd",
+  "previewSha256": "14340f2cd180c9756eb629992a3ce462482556ff96e88b5c0c8b8346b946ca5f"
+}

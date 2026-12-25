@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "hzxjason/strength-window",
+  "version": "1.0.0",
+  "submissionId": "e2b599ca-1a85-46aa-a3c1-09bdfe0fde2e",
+  "name": {
+    "en": "Relative Strength Window",
+    "zh": "相对强弱区间定位"
+  },
+  "summary": {
+    "en": "Compare RSI with its location inside its own recent range. The two scales can tell different stories.",
+    "zh": "对照 RSI 绝对水平与其在近期高低区间内的位置，观察动量是否出现局部变化。"
+  },
+  "usage": {
+    "en": "Period sets the RSI window. HistoryN measures the high and low of that RSI, using 24 readings by default. A blue Location near 100 means RSI is near its local high, even when the amber Strength is moderate. Location shows 50 for a flat window. Use 20 and 80 as visual guides. The default comparison needs 38 bars and can move before the current bar closes. Recursive RSI can change with a longer price history.",
+    "zh": "Period 控制 RSI 周期，HistoryN 默认对比最近 24 个 RSI 读数的高低点。蓝色 Location 接近 100 说明 RSI 位于近期高位，此时金色 Strength 本身可能仍然适中。窗口完全持平时定位值为 50。20 和 80 为参考线。默认至少需要 38 根，当前值随盘中价格变化。递推 RSI 会受到历史长度影响。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "oscillator",
+  "tags": [
+    "RSI",
+    "momentum",
+    "强弱",
+    "震荡"
+  ],
+  "type": "indicator",
+  "placement": "SUB_PANE",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 14,
+      "key": "period"
+    },
+    {
+      "defaultValue": 24,
+      "key": "historyn"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#f2a84c",
+      "key": "strength",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#339fde",
+      "key": "location",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "085360c9d3f4d0bfec494ec2d08e81bd349d3095eb04f9ab744838ded67fea41",
+  "previewSha256": "b08878365c3a6f38ade9d084a72807eb80eaa71e546e1272694815db2d99a2cd"
+}

@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "bar": 11,
+      "output": "meanprice",
+      "tolerance": 1e-06,
+      "value": 106.28583333333331
+    },
+    {
+      "bar": 63,
+      "output": "meanprice",
+      "tolerance": 1e-06,
+      "value": 107.69583333333333
+    },
+    {
+      "bar": 95,
+      "output": "meanprice",
+      "tolerance": 1e-06,
+      "value": 107.55999999999996
+    },
+    {
+      "bar": 127,
+      "output": "meanprice",
+      "tolerance": 1e-06,
+      "value": 109.1925
+    },
+    {
+      "bar": 255,
+      "output": "meanprice",
+      "tolerance": 1e-06,
+      "value": 111.91416666666667
+    },
+    {
+      "bar": 12,
+      "output": "liveflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 63,
+      "output": "liveflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "liveflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 230,
+      "output": "liveflag",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "liveflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 13,
+      "output": "closedflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 63,
+      "output": "closedflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "closedflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 231,
+      "output": "closedflag",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "closedflag",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 46,
+      "output": "updot",
+      "tolerance": 1e-06,
+      "value": 103.65
+    },
+    {
+      "bar": 230,
+      "output": "updot",
+      "tolerance": 1e-06,
+      "value": 107.53
+    },
+    {
+      "bar": 23,
+      "output": "downdot",
+      "tolerance": 1e-06,
+      "value": 103.66
+    },
+    {
+      "bar": 138,
+      "output": "downdot",
+      "tolerance": 1e-06,
+      "value": 107.78
+    }
+  ],
+  "fixture": "wave-v1"
+}

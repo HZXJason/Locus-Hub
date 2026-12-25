@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "bar": 17,
+      "output": "balance",
+      "tolerance": 1e-06,
+      "value": -11.82700565619944
+    },
+    {
+      "bar": 63,
+      "output": "balance",
+      "tolerance": 1e-06,
+      "value": 18.025398168120514
+    },
+    {
+      "bar": 96,
+      "output": "balance",
+      "tolerance": 1e-06,
+      "value": -88.18897637795287
+    },
+    {
+      "bar": 127,
+      "output": "balance",
+      "tolerance": 1e-06,
+      "value": 11.515839824728008
+    },
+    {
+      "bar": 255,
+      "output": "balance",
+      "tolerance": 1e-06,
+      "value": -1.1482791026122956
+    },
+    {
+      "bar": 21,
+      "output": "smoothed",
+      "tolerance": 1e-06,
+      "value": -12.947595485515228
+    },
+    {
+      "bar": 63,
+      "output": "smoothed",
+      "tolerance": 1e-06,
+      "value": 21.632830304952943
+    },
+    {
+      "bar": 100,
+      "output": "smoothed",
+      "tolerance": 1e-06,
+      "value": -37.54592842516858
+    },
+    {
+      "bar": 127,
+      "output": "smoothed",
+      "tolerance": 1e-06,
+      "value": 13.883927272679689
+    },
+    {
+      "bar": 255,
+      "output": "smoothed",
+      "tolerance": 1e-06,
+      "value": 2.1161399445902114
+    }
+  ],
+  "fixture": "wave-v1"
+}

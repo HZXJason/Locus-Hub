@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "bar": 16,
+      "output": "basis",
+      "tolerance": 1e-06,
+      "value": 105.97375
+    },
+    {
+      "bar": 63,
+      "output": "basis",
+      "tolerance": 1e-06,
+      "value": 106.9109375
+    },
+    {
+      "bar": 95,
+      "output": "basis",
+      "tolerance": 1e-06,
+      "value": 107.55999999999996
+    },
+    {
+      "bar": 127,
+      "output": "basis",
+      "tolerance": 1e-06,
+      "value": 108.4346875
+    },
+    {
+      "bar": 255,
+      "output": "basis",
+      "tolerance": 1e-06,
+      "value": 111.4446875
+    },
+    {
+      "bar": 16,
+      "output": "upperrail",
+      "tolerance": 1e-06,
+      "value": 107.58024999999999
+    },
+    {
+      "bar": 63,
+      "output": "upperrail",
+      "tolerance": 1e-06,
+      "value": 108.75306336711958
+    },
+    {
+      "bar": 95,
+      "output": "upperrail",
+      "tolerance": 1e-06,
+      "value": 107.8102970228475
+    },
+    {
+      "bar": 127,
+      "output": "upperrail",
+      "tolerance": 1e-06,
+      "value": 110.13887904685342
+    },
+    {
+      "bar": 255,
+      "output": "upperrail",
+      "tolerance": 1e-06,
+      "value": 113.33568337024525
+    },
+    {
+      "bar": 16,
+      "output": "lowerrail",
+      "tolerance": 1e-06,
+      "value": 104.36725
+    },
+    {
+      "bar": 63,
+      "output": "lowerrail",
+      "tolerance": 1e-06,
+      "value": 105.06881163288043
+    },
+    {
+      "bar": 95,
+      "output": "lowerrail",
+      "tolerance": 1e-06,
+      "value": 107.30970297715243
+    },
+    {
+      "bar": 127,
+      "output": "lowerrail",
+      "tolerance": 1e-06,
+      "value": 106.73049595314657
+    },
+    {
+      "bar": 255,
+      "output": "lowerrail",
+      "tolerance": 1e-06,
+      "value": 109.55369162975475
+    },
+    {
+      "bar": 16,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": -1.113445378151252
+    },
+    {
+      "bar": 63,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": 0.6342196919621044
+    },
+    {
+      "bar": 95,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": 3.0659020466589953e-13
+    },
+    {
+      "bar": 96,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": -35.823038955847714
+    },
+    {
+      "bar": 127,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": 1.6849998495192526
+    },
+    {
+      "bar": 255,
+      "output": "offsetatr",
+      "tolerance": 1e-06,
+      "value": 0.033613241044129
+    }
+  ],
+  "fixture": "wave-v1"
+}

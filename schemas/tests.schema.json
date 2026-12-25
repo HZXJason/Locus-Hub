@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:locus-hub:tests:1",
+  "title": "Numeric expectations, zero-based bar indices",
+  "type": "object", "additionalProperties": false, "required": ["fixture", "checks"],
+  "properties": {
+    "fixture": { "const": "wave-v1" },
+    "checks": {
+      "type": "array", "minItems": 1, "maxItems": 128,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["output", "bar", "value", "tolerance"],
+        "properties": {
+          "output": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "bar": { "type": "integer", "minimum": 0, "maximum": 255 },
+          "value": { "type": "number" },
+          "tolerance": { "type": "number", "minimum": 0, "maximum": 0.0001 }
+        }
+      }
+    }
+  }
+}

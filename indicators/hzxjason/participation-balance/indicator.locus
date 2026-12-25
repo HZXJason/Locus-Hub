@@ -1,0 +1,10 @@
+{ OHLCV proxy. No inference of trade aggressor or order book depth. }
+Span := INPUT(18, 3, 90, 1, "Participation window");
+SmoothN := INPUT(5, 2, 30, 1, "Smoothing window");
+Spread := H - L;
+Bias := IF(Spread > 0, (2 * C - H - L) / Spread, 0);
+Weight := MAX(0, NZ(V, 0));
+Total := SUM(Weight, Span);
+Balance : IF(Total > 0, 100 * SUM(Weight * Bias, Span) / Total, NA), HISTOGRAM;
+Smoothed : MA(Balance, SmoothN), #eaa23a, LINETHICK2;
+HLINE(0, COLORGRAY);

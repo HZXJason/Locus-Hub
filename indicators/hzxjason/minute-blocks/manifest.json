@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "hzxjason/minute-blocks",
+  "version": "1.0.0",
+  "submissionId": "5c47333a-b4dc-47b5-8233-0b8bbc33627f",
+  "name": {
+    "en": "Confirmed and Live Minute Blocks",
+    "zh": "跨分钟均线确认与预览"
+  },
+  "summary": {
+    "en": "Compare the last three completed minute blocks with an estimate that includes the developing block.",
+    "zh": "在连续一分钟图上，对照最近三个完整区块的均线与包含当前区块的预估均线。"
+  },
+  "usage": {
+    "en": "Use continuous, UTC-aligned one-minute bars. Minutes defaults to 5. The amber Confirmed line averages the last three completed block closes and updates at the next block boundary. The blue Developing line includes the current price and the last two completed blocks. It can change intrabar. Both series stay blank on slower intervals or until four blocks of minute continuity are observed after a gap. Blocks start on Unix epoch multiples, without exchange session realignment. No secondary feed is requested.",
+    "zh": "适用于 UTC 整分钟对齐的连续一分钟图。Minutes 默认 5。金色 Confirmed 对最近三个完整区块的收盘价取均值，在下一区块起点更新。蓝色 Developing 用当前价和前两个完整区块收盘价估算，盘中可变。其他较长周期或缺口后尚未重新积累四个区块的连续分钟间隔时均留空。区块依 Unix 纪元的整数倍对齐，不按交易所开盘时间重置，无需第二路行情。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "mtf",
+  "tags": [
+    "MTF",
+    "confirmed",
+    "intrabar",
+    "多周期"
+  ],
+  "type": "indicator",
+  "placement": "MAIN",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 5,
+      "key": "minutes"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#f2a23d",
+      "key": "confirmed",
+      "lineWidth": 2.2,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#3099df",
+      "key": "developing",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "ff7b0c41aeb7a8a4173c24d8c47c0eeef7267931545b2548a8c032a3da711c82",
+  "previewSha256": "91e8bdfb8c8d1d682633ebea3196d216e32d85031e8a40576c9d8b5479d44b40"
+}

@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "bar": 5,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 106.95666666666668
+    },
+    {
+      "bar": 63,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 107.9852380952381
+    },
+    {
+      "bar": 95,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 107.56000000000002
+    },
+    {
+      "bar": 127,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 110.1661904761905
+    },
+    {
+      "bar": 250,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 112.3061904761905
+    },
+    {
+      "bar": 255,
+      "output": "quick",
+      "tolerance": 1e-06,
+      "value": 111.85333333333334
+    },
+    {
+      "bar": 17,
+      "output": "middle",
+      "tolerance": 1e-06,
+      "value": 105.74944444444445
+    },
+    {
+      "bar": 63,
+      "output": "middle",
+      "tolerance": 1e-06,
+      "value": 106.92444444444443
+    },
+    {
+      "bar": 95,
+      "output": "middle",
+      "tolerance": 1e-06,
+      "value": 107.55999999999997
+    },
+    {
+      "bar": 127,
+      "output": "middle",
+      "tolerance": 1e-06,
+      "value": 108.51333333333334
+    },
+    {
+      "bar": 255,
+      "output": "middle",
+      "tolerance": 1e-06,
+      "value": 111.39777777777778
+    },
+    {
+      "bar": 39,
+      "output": "anchor",
+      "tolerance": 1e-06,
+      "value": 104.01525
+    },
+    {
+      "bar": 63,
+      "output": "anchor",
+      "tolerance": 1e-06,
+      "value": 104.54924999999999
+    },
+    {
+      "bar": 95,
+      "output": "anchor",
+      "tolerance": 1e-06,
+      "value": 107.63224999999997
+    },
+    {
+      "bar": 127,
+      "output": "anchor",
+      "tolerance": 1e-06,
+      "value": 107.00699999999998
+    },
+    {
+      "bar": 255,
+      "output": "anchor",
+      "tolerance": 1e-06,
+      "value": 109.2115
+    },
+    {
+      "bar": 41,
+      "output": "closedstack",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 63,
+      "output": "closedstack",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 95,
+      "output": "closedstack",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "closedstack",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "closedstack",
+      "tolerance": 1e-06,
+      "value": 1.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

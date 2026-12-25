@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "bar": 18,
+      "output": "priorhigh",
+      "tolerance": 1e-06,
+      "value": 108.25
+    },
+    {
+      "bar": 63,
+      "output": "priorhigh",
+      "tolerance": 1e-06,
+      "value": 108.78
+    },
+    {
+      "bar": 95,
+      "output": "priorhigh",
+      "tolerance": 1e-06,
+      "value": 107.56
+    },
+    {
+      "bar": 127,
+      "output": "priorhigh",
+      "tolerance": 1e-06,
+      "value": 110.98
+    },
+    {
+      "bar": 255,
+      "output": "priorhigh",
+      "tolerance": 1e-06,
+      "value": 113.24
+    },
+    {
+      "bar": 18,
+      "output": "priorlow",
+      "tolerance": 1e-06,
+      "value": 103.91
+    },
+    {
+      "bar": 63,
+      "output": "priorlow",
+      "tolerance": 1e-06,
+      "value": 103.43
+    },
+    {
+      "bar": 95,
+      "output": "priorlow",
+      "tolerance": 1e-06,
+      "value": 107.56
+    },
+    {
+      "bar": 127,
+      "output": "priorlow",
+      "tolerance": 1e-06,
+      "value": 106.37
+    },
+    {
+      "bar": 255,
+      "output": "priorlow",
+      "tolerance": 1e-06,
+      "value": 109.21
+    },
+    {
+      "bar": 18,
+      "output": "midpoint",
+      "tolerance": 1e-06,
+      "value": 106.08
+    },
+    {
+      "bar": 63,
+      "output": "midpoint",
+      "tolerance": 1e-06,
+      "value": 106.105
+    },
+    {
+      "bar": 95,
+      "output": "midpoint",
+      "tolerance": 1e-06,
+      "value": 107.56
+    },
+    {
+      "bar": 127,
+      "output": "midpoint",
+      "tolerance": 1e-06,
+      "value": 108.67500000000001
+    },
+    {
+      "bar": 255,
+      "output": "midpoint",
+      "tolerance": 1e-06,
+      "value": 111.225
+    },
+    {
+      "bar": 19,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 63,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 95,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 127,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 0.0
+    },
+    {
+      "bar": 249,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 1.0
+    },
+    {
+      "bar": 255,
+      "output": "closedbreak",
+      "tolerance": 1e-06,
+      "value": 0.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

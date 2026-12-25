@@ -1,0 +1,10 @@
+{ Short true range as a percentage displacement from its slow baseline. }
+NearN := INPUT(5, 2, 9, 1, "Recent range");
+FarN := INPUT(28, 10, 100, 1, "Reference range");
+Gate := INPUT(18, 5, 60, 1, "Regime threshold percent");
+Recent := MA(TR, NearN);
+Background := MA(TR, FarN);
+Pulse : IF(BARPOS >= FarN AND Background > 0, 100 * (Recent / Background - 1), NA), HISTOGRAM;
+Expansion : Gate, #eb9952, DASHED;
+Compression : -Gate, #25aeb8, DASHED;
+HLINE(0, COLORGRAY);

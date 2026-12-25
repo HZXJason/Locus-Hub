@@ -1,0 +1,13 @@
+{ Numeric alert channels, no messages or order execution. }
+Span := INPUT(12, 4, 90, 1, "Baseline window");
+Factor := INPUT(1.4, 1, 5, 0.1, "Volume multiple");
+MeanPrice : MA(C, Span), #eaa031, LINETHICK2;
+BaseVolume := REF(MA(V, Span), 1);
+Liquid := BaseVolume > 0 AND V >= BaseVolume * Factor;
+Strong := C > MeanPrice AND C > O AND C > REF(C, 1);
+Weak := C < MeanPrice AND C < O AND C < REF(C, 1);
+Ready := BARPOS >= Span AND BaseVolume > 0 AND V >= 0;
+LiveFlag : IF(Ready, IF(Liquid, Strong - Weak, 0), NA), NODRAW;
+ClosedFlag : REF(LiveFlag, 1), NODRAW;
+UpDot : IF(LiveFlag > 0, L, NA), CIRCLEDOT, #24c6bc, LINETHICK5;
+DownDot : IF(LiveFlag < 0, H, NA), CIRCLEDOT, #f87171, LINETHICK5;

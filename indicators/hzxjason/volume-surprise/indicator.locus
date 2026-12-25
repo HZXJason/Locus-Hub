@@ -1,0 +1,9 @@
+{ Freeze the baseline at the previous bar to avoid diluting spikes. }
+Lookback := INPUT(20, 4, 100, 1, "Baseline window");
+Trigger := INPUT(2, 1.1, 6, 0.1, "Unusual volume multiple");
+Base := REF(MA(V, Lookback), 1);
+Usable := BARPOS >= Lookback AND Base > 0 AND V >= 0;
+Multiple : IF(Usable, V / Base, NA), HISTOGRAM;
+Threshold : Trigger, #f0ad40, DASHED;
+Spike : IF(Multiple >= Trigger, Multiple, NA), CIRCLEDOT, #e59f23, LINETHICK4;
+ClosedSpike : REF(IF(Usable, Multiple >= Trigger, NA), 1), NODRAW;

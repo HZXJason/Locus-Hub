@@ -1,0 +1,9 @@
+{ Freeze both the center and volatility before each new bar starts. }
+Span := INPUT(16, 3, 90, 1, "ATR and mean window");
+Factor := INPUT(1.8, 0.5, 5, 0.1, "True range multiple");
+Basis : REF(MA(HL2, Span), 1), #e8ad4d, DASHED;
+BandSize := Factor * REF(ATR(Span), 1);
+UpperRail : Basis + BandSize, #358ed8, LINETHICK2;
+LowerRail : Basis - BandSize, #358ed8, LINETHICK2;
+FILL(UpperRail, LowerRail, "#358ed817");
+OffsetATR : IF(BandSize > 0, (C - Basis) * Factor / BandSize, NA), NODRAW;

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:locus-hub:reviews:1",
+  "title": "Operator decisions, kept separately from all proposed files",
+  "type": "object", "additionalProperties": false, "required": ["schema", "entries"],
+  "properties": {
+    "schema": { "const": 1 },
+    "entries": {
+      "type": "array", "minItems": 1, "maxItems": 25000,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "version", "digest", "owner", "ownerId", "reviewer", "featured", "approved", "rightsChecked", "verifiedVia", "reference"],
+        "properties": {
+          "id": { "$ref": "urn:locus-hub:manifest:1#/$defs/identity" },
+          "version": { "$ref": "urn:locus-hub:manifest:1#/$defs/version" },
+          "digest": { "$ref": "urn:locus-hub:manifest:1#/$defs/sha256" },
+          "owner": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,38}$" },
+          "ownerId": { "type": "string", "pattern": "^[1-9][0-9]{0,19}$" },
+          "reviewer": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "\\S" },
+          "featured": { "type": "boolean" },
+          "rightsChecked": { "const": true },
+          "approved": { "const": true },
+          "verifiedVia": { "enum": ["pull_request", "verified_github", "local_fixture"] },
+          "reference": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "\\S" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "bar": 28,
+      "output": "pulse",
+      "tolerance": 1e-06,
+      "value": 4.441972562106322
+    },
+    {
+      "bar": 63,
+      "output": "pulse",
+      "tolerance": 1e-06,
+      "value": 2.540671512634396
+    },
+    {
+      "bar": 100,
+      "output": "pulse",
+      "tolerance": 1e-06,
+      "value": 460.00000000000006
+    },
+    {
+      "bar": 127,
+      "output": "pulse",
+      "tolerance": 1e-06,
+      "value": -11.50665732305508
+    },
+    {
+      "bar": 255,
+      "output": "pulse",
+      "tolerance": 1e-06,
+      "value": -10.953375086986995
+    },
+    {
+      "bar": 0,
+      "output": "expansion",
+      "tolerance": 1e-06,
+      "value": 18.0
+    },
+    {
+      "bar": 63,
+      "output": "expansion",
+      "tolerance": 1e-06,
+      "value": 18.0
+    },
+    {
+      "bar": 95,
+      "output": "expansion",
+      "tolerance": 1e-06,
+      "value": 18.0
+    },
+    {
+      "bar": 127,
+      "output": "expansion",
+      "tolerance": 1e-06,
+      "value": 18.0
+    },
+    {
+      "bar": 255,
+      "output": "expansion",
+      "tolerance": 1e-06,
+      "value": 18.0
+    },
+    {
+      "bar": 0,
+      "output": "compression",
+      "tolerance": 1e-06,
+      "value": -18.0
+    },
+    {
+      "bar": 63,
+      "output": "compression",
+      "tolerance": 1e-06,
+      "value": -18.0
+    },
+    {
+      "bar": 95,
+      "output": "compression",
+      "tolerance": 1e-06,
+      "value": -18.0
+    },
+    {
+      "bar": 127,
+      "output": "compression",
+      "tolerance": 1e-06,
+      "value": -18.0
+    },
+    {
+      "bar": 255,
+      "output": "compression",
+      "tolerance": 1e-06,
+      "value": -18.0
+    }
+  ],
+  "fixture": "wave-v1"
+}

@@ -1,0 +1,10 @@
+{ Relative strength and its position inside the recent RSI range. }
+Period := INPUT(14, 3, 40, 1, "RSI window");
+HistoryN := INPUT(24, 5, 90, 1, "Comparison window");
+Strength : IF(BARPOS >= Period, RSI(C, Period), NA), #f2a84c, LINETHICK2;
+Bottom := LLV(Strength, HistoryN);
+Top := HHV(Strength, HistoryN);
+Where := IF(Top - Bottom > 0.0000001, 100 * (Strength - Bottom) / (Top - Bottom), 50);
+Location : IF(BARPOS >= Period + HistoryN - 1, Where, NA), #339fde, LINETHICK2;
+HLINE(80, COLORGRAY);
+HLINE(20, COLORGRAY);

@@ -1,0 +1,10 @@
+{ Three deliberately disjoint windows keep the horizons ordered. }
+FastN := INPUT(6, 2, 10, 1, "Fast window");
+MidN  := INPUT(18, 11, 25, 1, "Middle window");
+SlowN := INPUT(40, 26, 120, 1, "Slow window");
+Quick : WMA(C, FastN), #24c6bc, LINETHICK2;
+Middle : MA(C, MidN), #e9ac42, LINETHICK2;
+Anchor : MA(C, SlowN), #9689f5, LINETHICK3;
+Up := Quick > Middle AND Middle > Anchor AND Anchor > REF(Anchor, 1);
+Down := Quick < Middle AND Middle < Anchor AND Anchor < REF(Anchor, 1);
+ClosedStack : REF(IF(BARPOS >= SlowN, Up - Down, NA), 1), NODRAW;

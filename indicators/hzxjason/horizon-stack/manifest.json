@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "hzxjason/horizon-stack",
+  "version": "1.0.0",
+  "submissionId": "675b0217-88cb-4ef3-a954-84ac9e2fdb49",
+  "name": {
+    "en": "Three-Horizon Alignment",
+    "zh": "三窗均线确认"
+  },
+  "summary": {
+    "en": "Track price across three ordered windows. A separate readout waits for the slow line to confirm direction.",
+    "zh": "对比短、中、长三个窗口的价格重心，用长均线的方向确认排列。"
+  },
+  "usage": {
+    "en": "Quick weights the most recent closes more heavily. Middle and Anchor give equal weight to every bar. FastN, MidN and SlowN default to 6, 18 and 40 bars. Their ranges keep them ordered. ClosedStack uses the previous bar only. A reading of 1 means Quick was above Middle, Middle above Anchor and Anchor rising. The opposite gives −1. Mixed readings give 0. The first confirmed reading needs 42 bars. All three lines use the current chart interval and can move while the candle is open.",
+    "zh": "Quick 对近期收盘价赋予更高权重，Middle 和 Anchor 使用等权均线。FastN、MidN、SlowN 默认分别为 6、18、40 根，取值范围互不重叠。ClosedStack 只读上一根已收盘 K 线。短线高于中线、中线高于长线且长线抬升时为 1，反向为 −1，其余为 0。默认第 42 根起才有确认读数。三条线都使用当前图表周期，盘中会变化。"
+  },
+  "author": {
+    "name": "HZXJason",
+    "github": "hzxjason",
+    "homepage": "https://github.com/hzxjason"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "origin": "original",
+  "sourceUrl": "",
+  "rights": true,
+  "category": "trend",
+  "tags": [
+    "WMA",
+    "MA",
+    "alignment",
+    "均线"
+  ],
+  "type": "indicator",
+  "placement": "MAIN",
+  "minClient": "0.4.6",
+  "language": 1,
+  "dependencies": [],
+  "capabilities": [
+    "series"
+  ],
+  "params": [
+    {
+      "defaultValue": 6,
+      "key": "fastn"
+    },
+    {
+      "defaultValue": 18,
+      "key": "midn"
+    },
+    {
+      "defaultValue": 40,
+      "key": "slown"
+    }
+  ],
+  "outputs": [
+    {
+      "defaultColor": "#24c6bc",
+      "key": "quick",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#e9ac42",
+      "key": "middle",
+      "lineWidth": 1.6,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#9689f5",
+      "key": "anchor",
+      "lineWidth": 2.2,
+      "plotType": "LINE"
+    },
+    {
+      "defaultColor": "#a78bfa",
+      "key": "closedstack",
+      "lineWidth": 1.5,
+      "plotType": "HIDDEN"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": {
+    "en": "Initial series, synthetic preview and reference values.",
+    "zh": "首版公式、合成样本预览与参考数值。"
+  },
+  "sourceSha256": "f30124490e6fe37b1a50942fc5d32e476bf09d6d809041238c3253142031040a",
+  "previewSha256": "e7f8044b0a027399f02435a2b97d740b7056d9fa0677e3281589afa8a8b595e7"
+}
