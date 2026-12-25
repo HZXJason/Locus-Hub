@@ -8,16 +8,14 @@ Use your own work or obtain explicit permission to redistribute the formula, tra
 
 Protocol v1 accepts MIT, Apache-2.0 and BSD-3-Clause for indicator packages. Check the original terms and retain required notices. If upstream terms do not permit one of these licenses, stop and ask for a rights review. Do not relabel the work.
 
-**Use [the fork workflow](#from-a-fork) today.** Desktop integration and online intake will open separately.
+**Use [the fork workflow](#from-a-fork) today.**
 
-## From the editor (upcoming)
+## Export from Locus 0.4.6
 
 1. Open **Share to Locus Hub** and review the current source. Use the exact lowercase GitHub login and a permanent lowercase slug. Supply an author display name, both languages, category, tags, license and release notes.
 2. Run the local checks. Check at least one numerical result independently. Include the optional synthetic preview only if it represents the calculation clearly.
-3. Review every file, including source comments. Remove secrets, paths, identifiable records, links and promotions. Submit only when the configured inbox is available and you intend the reviewed files to become public. The editor does not require a GitHub token.
-4. Check Community → My submissions for receipts. Preview creates no journal entry. Export only saves a local file. A receipt confirms intake. A maintainer must still verify ownership and redistribution rights. You may be asked to prove control of your GitHub account. Once a release appears in the signed catalog, the client can match the accepted package even while signed out of GitHub.
-
-If online intake is unavailable, keep the exported `.hub.json`. Submit again from the editor when service is available or ask a maintainer for an intake channel. Keep unchecked packages out of public issues. Git users can follow the steps below.
+3. Inspect each file and all source comments. Remove credentials, local paths, personal information, promotions and unrelated links.
+4. Choose **Export package** to save a local `.hub.json` file. The editor needs no password or access token. Follow the steps below to unpack, review and submit a pull request. Exporting alone does not start a review. Keep the full package out of public issues.
 
 The proof of identity is separate from the public submission UUID. Someone else who knows the UUID cannot claim your namespace. If a submission needs changes, fix the reported fields, review the new bytes and generate a fresh UUID. Keep the same proposed version until a version has actually been released.
 

@@ -6,7 +6,7 @@ Locus Hub is a collection of inspectable chart indicators. Each folder contains 
 
 [Browse all 11 indicators](https://locuschart.com/en/hub/) · [Signed catalog](https://locuschart.com/hub/v1/latest.json) · [Ed25519 public key](catalog-v1.pub)
 
-The website and GitHub collection are live. View the source, compare synthetic charts and [contribute a pull request](CONTRIBUTING.md). Desktop integration will ship separately. The first catalog targets Hub-enabled clients starting at 0.4.6. Locus 0.4.5 has no Community panel or submission service.
+Use [Locus 0.4.6](https://github.com/HZXJason/Locus/releases/tag/v0.4.6) or later to sync, preview and install indicators. On 0.4.5 you can still explore the formulas and synthetic charts on the website.
 
 ## Explore the first collection
 
@@ -29,11 +29,11 @@ The website and GitHub collection are live. View the source, compare synthetic c
 
 All previews and numerical samples use the [synthetic fixture](tools/wave.mjs). Each image demonstrates a calculation on invented prices. Incomplete candles can change. The studies do not submit orders or promise returns.
 
-## Using a future Hub-enabled client
+## Using Locus Hub
 
-In a configured Locus client, open **Indicators → Community**, search by `author/slug`, inspect the source and choose a version. Catalog refreshes list reviewed changes. Installing another version leaves existing bindings intact. Duplicate an indicator to edit your own copy.
+Open **Indicators → Community** and select **Sync once** or **Sync every 6 hours**. Search for `hzxjason/atr-rails`, inspect the source, settings and release history, then install it and add it to your chart. Installed versions work offline. Existing chart references survive an upgrade. Select **Edit a copy** to customize the formula. The next successful sync disables revoked versions.
 
-When the online inbox is available, open the formula editor and choose **Share to Locus Hub**. Examine the complete package before confirming transmission. You can also export an offline copy or [open a pull request](CONTRIBUTING.md). An exported package still needs submission. Match a published release by identity, version and exact package digest.
+Choose **Share to Locus Hub** in the formula editor’s script menu. Run local checks, inspect the files and export the package. Follow the [contribution guide](CONTRIBUTING.md) to open a GitHub pull request. Export saves a local file. Direct in-app submission is not available yet.
 
 ## Validate locally
 
